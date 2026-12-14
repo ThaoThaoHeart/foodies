@@ -5,6 +5,10 @@ import classes from "./page.module.css";
 import MealsGrid from "@/components/meals/meals-grid";
 import { getAllMeals } from "@/lib/meals";
 
+export const metadata = {
+  title: 'All Meals',
+  description: 'Brown the delicious meals to perfection',
+};
 
 async function Meals() {
   const meals = await getAllMeals();
